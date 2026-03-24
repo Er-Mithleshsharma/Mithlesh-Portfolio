@@ -8,9 +8,10 @@ import { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Contact | Mithlesh sharma",
+  title: "Contact",
   description:
-    "Mithlesh sharma is a developer, writer and speaker. He is a digital nomad and travels around the world while working remotely.",
+    "Get in touch with Mithlesh Sharma for freelance work, job opportunities, or collaboration. Full-stack product engineer available for hire.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function Projects() {

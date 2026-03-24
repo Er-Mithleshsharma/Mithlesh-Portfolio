@@ -14,35 +14,58 @@ import { IconLayoutSidebarRightCollapse } from "@tabler/icons-react";
 import { isMobile } from "@/lib/utils";
 
 export const Sidebar = () => {
-  const [open, setOpen] = useState(isMobile() ? false : true);
+  const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  React.useEffect(() => {
+    setMounted(true);
+    if (!isMobile()) {
+      setOpen(true);
+    }
+  }, []);
 
   return (
     <>
       <AnimatePresence>
         {open && (
-          <motion.div
-            initial={{ x: -200 }}
-            animate={{ x: 0 }}
-            transition={{ duration: 0.2, ease: "linear" }}
-            exit={{ x: -200 }}
-            className="px-6  z-[100] py-10 bg-neutral-100 max-w-[14rem] lg:w-fit  fixed lg:relative  h-screen left-0 flex flex-col justify-between"
-          >
-            <div className="flex-1 overflow-auto">
-              <SidebarHeader />
-              <Navigation setOpen={setOpen} />
-            </div>
-            <div onClick={() => isMobile() && setOpen(false)}>
-              <Badge href="/resume" text="Read Resume" />
-            </div>
-          </motion.div>
+          <>
+            {isMobile() && (
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                className="fixed inset-0 bg-black/30 z-[99] lg:hidden"
+                onClick={() => setOpen(false)}
+              />
+            )}
+            <motion.div
+              initial={{ x: -200 }}
+              animate={{ x: 0 }}
+              transition={{ duration: 0.2, ease: "linear" }}
+              exit={{ x: -200 }}
+              className="px-6  z-[100] py-10 bg-neutral-100 max-w-[14rem] lg:w-fit  fixed lg:relative  h-screen left-0 flex flex-col justify-between"
+            >
+              <div className="flex-1 overflow-auto">
+                <SidebarHeader />
+                <Navigation setOpen={setOpen} />
+              </div>
+              <div onClick={() => isMobile() && setOpen(false)}>
+                <Badge href="/resume" text="Read Resume" />
+              </div>
+            </motion.div>
+          </>
         )}
       </AnimatePresence>
-      <button
-        className="fixed lg:hidden bottom-4 right-4 h-8 w-8 border border-neutral-200 rounded-full backdrop-blur-sm flex items-center justify-center z-50"
-        onClick={() => setOpen(!open)}
-      >
-        <IconLayoutSidebarRightCollapse className="h-4 w-4 text-secondary" />
-      </button>
+      {mounted && !open && (
+        <button
+          className="fixed lg:hidden bottom-4 right-4 h-10 w-10 border border-neutral-300 rounded-full backdrop-blur-md bg-white/70 shadow-lg flex items-center justify-center z-50 animate-sidebar-pulse"
+          onClick={() => setOpen(!open)}
+          aria-label="Open sidebar navigation"
+        >
+          <span className="absolute inset-0 rounded-full bg-sky-400 animate-sidebar-ping" />
+          <IconLayoutSidebarRightCollapse className="h-5 w-5 text-neutral-700 relative z-10" />
+        </button>
+      )}
     </>
   );
 };
@@ -107,7 +130,7 @@ const SidebarHeader = () => {
     <div className="flex space-x-2">
       <Image
         src="https://res.cloudinary.com/dejxspajc/image/upload/v1738278202/wfrdb2liwtpih2qecdnf.jpg"
-        alt="Avatar"
+        alt="Mithlesh Sharma - Product Engineer"
         height="40"
         width="40"
         className=" object-top rounded-full flex-shrink-0 object-cover h-10 w-10" 

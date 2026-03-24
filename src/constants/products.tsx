@@ -1,3 +1,8 @@
+import sf360 from "public/images/sportsfan360.png";
+import sf360_2 from "public/images/sportsfan360-2.png";
+import sf360_3 from "public/images/sportsfan360-3.png";
+import sf360_4 from "public/images/sportsfan360-4.png";
+import sf360_5 from "public/images/sportsfan360-5.png";
 import EC from "public/images/ec-image.png";
 import EC2 from "public/images/ec-2.png";
 import Sparkup from "public/images/sparkup.png";
@@ -14,7 +19,211 @@ import ss1 from "public/images/socketsphere.png";
 import ss2  from "public/images/socketsphere2.png";
 import portfolio from "public/images/portfolio.png";
 import portfolio1  from "public/images/experience.png";
+import sysdesign1 from "public/images/sysdesign1.png";
+import sysdesign2 from "public/images/sysdesign2.png";
+import sysdesign3 from "public/images/sysdesign3.png";
+import sysdesign4 from "public/images/sysdesign4.png";
+import sysdesign5 from "public/images/sysdesign5.png";
+import sysdesign6 from "public/images/sysdesign6.png";
+import sysdesign7 from "public/images/sysdesign7.png";
+import sysdesign8 from "public/images/sysdesign8.png";
 export const products = [
+  {
+    href: "https://sportsfan360.com/",
+    title: "SportsFan360",
+    description:
+      "A feature-rich mobile platform for sports fans to engage with live cricket content, build fantasy squads, chat with communities, and track fan sentiment.",
+    thumbnail: sf360,
+    images: [sf360, sf360_2, sf360_3, sf360_4, sf360_5],
+    stack: [
+      "React Native",
+      "Expo",
+      "Redux Toolkit",
+      "AWS Amplify",
+      "NativeWind",
+      "AWS Cognito",
+      "AWS API Gateway",
+      "AWS S3",
+      "HLS.js",
+      "TypeScript",
+    ],
+    slug: "SportsFan360",
+    content: (
+      <div>
+        <p>
+          SportsFan360 is a feature-rich mobile platform built for cricket enthusiasts. It combines social media-style feeds, real-time video streaming, fantasy squad building with auction mechanics, and community-driven chat, creating an immersive fan experience. Built with React Native and Expo for cross-platform delivery on iOS, Android, and Web.
+        </p>
+        <p>
+          Built at <strong>Atobic</strong>, this app is trusted by a growing user base of cricket fans.
+        </p>
+
+        <h3>My Contributions</h3>
+
+        <h4>🏏 Fantasy Squad Builder &amp; Auction System</h4>
+        <ul>
+          <li>Built custom fantasy cricket squad creation for tournaments like IPL 2026 and WPL 2026.</li>
+          <li>Implemented real-time auction-style bidding system with countdown timers for athlete selection.</li>
+          <li>Developed team formation management with role-based slots (Batter, Bowler, All-Rounder, Wicket-Keeper).</li>
+          <li>Created athlete comparison tool to evaluate player stats side-by-side before drafting.</li>
+          <li>Built leaderboard system with tournament-based rankings and scoring.</li>
+        </ul>
+
+        <h4>📰 Social Feed &amp; Content Creation</h4>
+        <ul>
+          <li>Developed infinite-scroll news feed with pull-to-refresh and paginated loading using NextToken-based pagination.</li>
+          <li>Built rich post creation with text, images, and media uploads via S3 presigned URLs.</li>
+          <li>Implemented interactive polls (Quiz and Opinion types) with single/multi-choice answers.</li>
+          <li>Added Repost and Echo (quote-repost) functionality for content sharing.</li>
+          <li>Built emoji-based reaction system on posts and comments with optimistic UI updates via Redux.</li>
+          <li>Developed threaded comment sections with nested replies.</li>
+          <li>Created skeleton loading (shimmer) components for smooth perceived performance.</li>
+        </ul>
+
+        <h4>🎥 Match Center &amp; Video Streaming</h4>
+        <ul>
+          <li>Integrated HLS-based live and on-demand video streaming with adaptive bitrate.</li>
+          <li>Built multi-audio track support with an audio language selector.</li>
+          <li>Developed cross-platform video player: native player on mobile, Video.js on web.</li>
+          <li>Implemented calendar-based match schedule browser with date filtering.</li>
+        </ul>
+
+        <h4>💬 Real-Time Chat &amp; Communities</h4>
+        <ul>
+          <li>Built group-based messaging system with real-time message loading.</li>
+          <li>Developed create and manage chat groups with member selection.</li>
+          <li>Implemented message reactions and reply-to-message threading.</li>
+          <li>Created group discovery tab to find and join public communities.</li>
+        </ul>
+
+        <h4>📊 Fan Sentiment &amp; Analytics</h4>
+        <ul>
+          <li>Built team-based fan sentiment dashboard per tournament.</li>
+          <li>Developed top bids tracking and top drafted players analytics across the platform.</li>
+          <li>Created team ranking cards with visual stat breakdowns.</li>
+        </ul>
+
+        <h4>🔐 Authentication &amp; Security</h4>
+        <ul>
+          <li>Implemented AWS Cognito-powered authentication via Amplify with multiple sign-in flows: Email/Password, OTP verification, Google Social Login.</li>
+          <li>Built forgot password flow with OTP-based reset and onboarding screens for first-time users.</li>
+          <li>Developed protected route navigation with automatic redirect for unauthenticated users.</li>
+          <li>Implemented token-based API authorization with automatic session refresh.</li>
+        </ul>
+
+        <h3>⚡ Key Technical Highlights</h3>
+        <ul>
+          <li>Optimistic UI Updates: Redux-powered instant feedback on likes, reactions, and post actions before server confirmation.</li>
+          <li>Presigned URL Media Pipeline: Secure S3 uploads for images and media without exposing credentials.</li>
+          <li>Real-Time Auction Timer: Global timer hook powering live countdown for squad auction bidding.</li>
+          <li>Modular Service Layer: 9 dedicated service modules abstracting all API communication with typed responses.</li>
+          <li>File-Based Routing: Expo Router with typed routes for compile-time route safety.</li>
+          <li>New Architecture Enabled: Running on React Native&apos;s New Architecture for improved performance.</li>
+        </ul>
+      </div>
+    ),
+  },
+  // AI Security Surveillance Platform - hidden for now
+  // {
+  //   href: "#",
+  //   title: "AI Security Surveillance Platform",
+  //   slug: "ai-security-platform",
+  //   ...
+  // },
+  {
+    href: "#",
+    title: "SysDesign Simulator",
+    description:
+      "An interactive learning platform where engineers master distributed systems and system design through hands-on simulations, chaos engineering, quizzes, and AI-powered architecture reviews.",
+    thumbnail: sysdesign1,
+    images: [sysdesign1, sysdesign2, sysdesign3, sysdesign4, sysdesign5, sysdesign6, sysdesign7, sysdesign8],
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS v4",
+      "Framer Motion",
+      "Zustand",
+      "React Query",
+      "React Router v6",
+      "Recharts",
+      "React Flow",
+      "Three.js",
+      "Supabase",
+      "Google OAuth",
+      "Gemini AI",
+      "Node.js",
+      "Express",
+      "MongoDB",
+    ],
+    slug: "sysdesign-simulator",
+    content: (
+      <div>
+        <p>
+          SysDesign Simulator is a gamified, interactive platform built for senior engineers preparing for system design interviews or looking to deepen their understanding of distributed systems. Instead of reading static articles, users learn by breaking things — spinning up infrastructure components on a live grid, injecting chaos (DDoS attacks, retry storms, cascading failures), and watching how their architecture holds up under pressure.
+        </p>
+        <p>
+          The platform follows a freemium model: all interactive concept simulators (load balancers, CDNs, database scaling, rate limiters, CAP theorem, etc.) are freely accessible without login. Signing in with Google unlocks progress tracking, quizzes with XP rewards, AI-powered architecture reviews, and mock interview prep. A full-screen &quot;Infra Game&quot; mode lets users build and defend infrastructure in real-time survival or sandbox scenarios with 5 progressive difficulty levels.
+        </p>
+
+        <h3>My Contributions</h3>
+
+        <h4>🧩 Interactive Concept Visualizers</h4>
+        <ul>
+          <li>Built 9 hands-on simulators covering core distributed systems topics: Load Balancer, CDN, Database Scaling, Event-Driven Architecture, Lambda/Serverless, Rate Limiter, CAP Theorem, Microservices, and &quot;What Breaks&quot; failure scenarios.</li>
+          <li>Each visualizer features real-time parameter adjustment, chaos injection (server crashes, network failures), and live metrics (latency, error rate, throughput).</li>
+          <li>Concepts are fetched from a backend content API and rendered with animated Framer Motion transitions.</li>
+        </ul>
+
+        <h4>🎮 Infra Game (Real-Time Infrastructure Simulator)</h4>
+        <ul>
+          <li>Designed and implemented a full-screen, real-time infrastructure defense game rendered with Three.js.</li>
+          <li>Players drag-and-drop 10 service types (Firewall, CDN, API Gateway, Load Balancer, Queue, Compute, Cache, SQL DB, NoSQL DB, Storage) onto a grid, connect them, and defend against escalating traffic waves.</li>
+          <li>Implemented a 5-level progression system: Basic Flow → Scaling → Resilience → Architecture Enforcement → Chaos Engineering.</li>
+          <li>Built advanced mechanics including retry storm amplification, compound chaos events (DDoS + retry + cache flush), cascading failure chains, backpressure simulation, gateway topology validation, and cache placement penalties.</li>
+          <li>Includes survival and sandbox modes, real-time metrics dashboard, replay snapshots, financial tracking, and an event log system.</li>
+        </ul>
+
+        <h4>🔐 Authentication &amp; Freemium Access Control</h4>
+        <ul>
+          <li>Integrated Supabase with Google OAuth for seamless sign-in.</li>
+          <li>Built a soft-login modal that prompts users only when they attempt gated actions (quizzes, AI features), keeping the core learning experience friction-free.</li>
+          <li>Implemented feature access stores with usage limits for AI reviews and mock interviews.</li>
+        </ul>
+
+        <h4>📝 Quiz &amp; Progress System</h4>
+        <ul>
+          <li>Built a quiz engine with multiple-choice questions, instant feedback with explanations, and XP rewards for passing scores (80%+).</li>
+          <li>Implemented a Zustand-based progress store with localStorage persistence tracking total XP, per-concept mastery (0-100%), completed quizzes, and XP history.</li>
+          <li>Dashboard displays skill scores, mastery rings, interview readiness levels (Junior → Staff), skill breakdowns (Scalability, Reliability, Cost Awareness, Performance), and elite achievement badges.</li>
+        </ul>
+
+        <h4>⚙️ Backend API</h4>
+        <ul>
+          <li>Built a Node.js/Express backend with MongoDB (Mongoose) for persistent data.</li>
+          <li>Implemented controllers for concepts, content, quizzes, progress tracking, and reading progress.</li>
+          <li>Added Supabase auth middleware, rate limiting, and error handling middleware.</li>
+          <li>Created a content system with JSON-based concept definitions and quiz question banks.</li>
+        </ul>
+
+        <h4>🤖 AI Integration</h4>
+        <ul>
+          <li>Integrated Google Gemini AI for architecture diagram reviews and mock interview sessions.</li>
+          <li>Built a chat drawer component for conversational AI interactions within the platform.</li>
+        </ul>
+
+        <h3>⚡ Key Technical Highlights</h3>
+        <ul>
+          <li>Real-time game loop with Three.js rendering, requestAnimationFrame-based tick system, and sub-100ms state sync to React UI.</li>
+          <li>Drag-and-drop service placement with grid snapping, ghost previews, and budget validation.</li>
+          <li>5-level chaos engineering progression with compound events, retry storm amplification, and cascading failure simulation.</li>
+          <li>Freemium architecture: all simulators free, auth-gated features use soft login prompts with zero friction for guests.</li>
+          <li>Zustand state management with persist middleware across auth, progress, UI, onboarding, and feature access stores.</li>
+          <li>Lazy-loaded routes with React.lazy() and Suspense for optimized bundle splitting.</li>
+          <li>Backend content API serving 9 concept definitions and quiz banks from structured JSON files.</li>
+        </ul>
+      </div>
+    ),
+  },
   {
     href: "https://www.essaychecker.ai/",
     title: "EssayChecker.ai",
@@ -47,7 +256,7 @@ export const products = [
         <h4>🛠️ AI-Based Essay Assistant</h4>
         <ul>
           <li>Developed an AI-driven essay improvement tool that provides step-by-step feedback, enhancing writing quality.</li>
-          <li>Implemented modular feedback—improving the introduction first, then cohesion, grammar, lexical resources, and overall structure.</li>
+          <li>Implemented modular feedback: improving the introduction first, then cohesion, grammar, lexical resources, and overall structure.</li>
           <li>Enhanced user engagement with real-time suggestions and progressive learning strategies.</li>
         </ul>
 
@@ -62,7 +271,7 @@ export const products = [
         <h4>🎨 UI/UX & Frontend Optimizations</h4>
         <ul>
           <li>Redesigned the homepage with modern UI using Preline CSS for a sleek and engaging user experience.</li>
-          <li>Handled multiple codebases—optimized <b>essaychecker.ai</b> for B2C users and <b>console.essaychecker.ai</b> for B2B clients.</li>
+          <li>Handled multiple codebases: optimized <b>essaychecker.ai</b> for B2C users and <b>console.essaychecker.ai</b> for B2B clients.</li>
           <li>Enhanced responsiveness and accessibility, ensuring a smooth experience across all devices.</li>
         </ul>
 
@@ -70,7 +279,7 @@ export const products = [
         <ul>
           <li>Currently leading the development of a Teacher App built with <b>Next.js</b>, where educators can share mock tests with students via email.</li>
           <li>Built a secure test environment where students can only attempt the test through a unique session-tracked link.</li>
-          <li>Implemented session storage and activity tracking to monitor every test action—when a user starts, submits, or exits the test.</li>
+          <li>Implemented session storage and activity tracking to monitor every test action: when a user starts, submits, or exits the test.</li>
           <li>Designed a strict submission flow where students cannot return to the test once submitted, ensuring exam integrity.</li>
         </ul>
 

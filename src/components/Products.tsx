@@ -30,13 +30,20 @@ export const Products = () => {
               key={product.href}
               className="group flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4 hover:bg-gray-50 rounded-2xl transition duration-200 pt-4"
             >
-              <Image
-                src={product.thumbnail}
-                alt="thumbnail"
-                height="200"
-                width="200"
-                className="rounded-md"
-              />
+              {product.images.length > 0 ? (
+                <Image
+                  src={product.thumbnail}
+                  alt="thumbnail"
+                  height="200"
+                  width="200"
+                  className="rounded-md h-[150px] w-[200px] object-cover flex-shrink-0"
+                />
+              ) : (
+                <div className="h-[150px] w-[200px] rounded-md bg-neutral-50 border border-neutral-200 flex flex-col items-center justify-center flex-shrink-0">
+                  <span className="text-3xl mb-1">🔒</span>
+                  <p className="text-neutral-400 text-xs">NDA</p>
+                </div>
+              )}
               <div className="flex flex-col justify-between">
                 <div>
                   <Heading

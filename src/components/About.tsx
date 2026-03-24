@@ -1,6 +1,7 @@
 "use client";
 import { Paragraph } from "@/components/Paragraph";
 import Image from "next/image";
+import React from "react";
 
 import { motion } from "framer-motion";
 
@@ -33,7 +34,7 @@ export default function About() {
               src={image}
               width={200}
               height={400}
-              alt="about"
+              alt={`Mithlesh Sharma - ${["portrait photo", "profile photo", "MERN stack developer", "developer photo"][index]}`}
               className="rounded-md object-cover transform rotate-3 shadow-xl block w-full h-40 md:h-60 hover:rotate-0 transition duration-200"
             />
           </motion.div>
@@ -71,18 +72,35 @@ export default function About() {
 
       <div className="max-w-4xl">
         <Paragraph className=" mt-4">
-          Hey there, I&apos;m Mithlesh sharma - a passionate developer, avid writer,
-          and a connoisseur of awesome design. Welcome to my corner of the
-          digital world!
+          Hey there, I&apos;m Mithlesh Sharma, a product engineer who loves turning
+          ideas into real, scalable products. I build things that people actually
+          use, and I care about making them fast, clean, and enjoyable.
         </Paragraph>
         <Paragraph className=" mt-4">
-        I am a dedicated BTech graduate with a strong passion for technology, innovation, and building scalable web applications. With expertise in the MERN (MongoDB, Express.js, React.js, Node.js) stack, I specialize in crafting efficient, high-performance solutions. My deep understanding of Data Structures and Algorithms (DSA) enables me to write optimized code, solving complex problems effectively. I believe in continuous learning and mastering core concepts to develop software that is both robust and scalable.
+          I&apos;m currently working as an Associate Software Product Engineer at{" "}
+          <strong>Atobic Technologies</strong>, where I&apos;ve built everything from
+          background verification platforms to a WhatsApp-based citizen services
+          prototype for the Uttarakhand Government. I also built{" "}
+          <strong>SportsFan360</strong>, a cross-platform mobile app for cricket
+          fans featuring live video streaming, fantasy squad auctions, social
+          feeds, and community chat, serving a growing user base.
+        </Paragraph>
+        <Paragraph className=" mt-4">
+          Before Atobic, I spent close to a year at <strong>EssayChecker.ai</strong>{" "}
+          as a web developer, where I shipped features used by 10,000+ students:
+          from AI-powered essay feedback to full-length IELTS mock tests with
+          real-time audio integration. I also integrated Razorpay payments and
+          built a multi-account B2B management system.
+        </Paragraph>
+        <Paragraph className=" mt-4">
+          On the side, I&apos;ve built <strong>SparkUp</strong> (a full-stack
+          networking platform deployed on AWS with real-time chat and payments),{" "}
+          <strong>MovieMentor</strong> (AI-powered movie recommendations), and
+          several other projects. I&apos;ve solved 300+ DSA problems, hold Institute
+          Rank 1 on GeeksForGeeks, and I&apos;m a 5-star coder on HackerRank.
         </Paragraph>
 
-        <Paragraph className=" mt-4">
-        Beyond academics, I have one year of experience as an intern at EssayChecker, where I honed my skills in full-stack development and gained hands-on exposure to real-world projects. I actively engage in coding challenges, explore emerging technologies, and contribute to open-source projects, fostering my growth as a developer. Passionate about building impactful software, I thrive in collaborative environments and am always eager to take on new challenges that push the boundaries of innovation
-        </Paragraph>
-       
+
       </div>
     </div>
   );

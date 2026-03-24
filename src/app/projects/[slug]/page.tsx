@@ -19,16 +19,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const product = products.find((p) => p.slug === slug) as Product | undefined;
   if (product) {
     return {
-      title: product.title,
+      title: `${product.title} — Project by Mithlesh Sharma`,
       description: product.description,
+      alternates: { canonical: `/projects/${slug}` },
+      openGraph: {
+        title: `${product.title} — Built by Mithlesh Sharma`,
+        description: product.description,
+        type: "article",
+      },
     };
   } else {
     return {
-      title: "Projects | Mithlesh sharma",
+      title: "Projects",
       description:
-        "Mithlesh sharma is a developer, writer and speaker. He is a digital nomad and travels around the world while working remotely.",
+        "Explore projects built by Mithlesh Sharma using React, Node.js, AWS, and more.",
     };
   }
+}
+
+export async function generateStaticParams() {
+  return products.map((product) => ({ slug: product.slug }));
 }
 
 export default function SingleProjectPage({

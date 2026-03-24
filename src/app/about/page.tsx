@@ -10,9 +10,10 @@ import { motion } from "framer-motion";
 import About from "@/components/About";
 
 export const metadata: Metadata = {
-  title: "About | Mithlesh sharma",
+  title: "About",
   description:
-    "Mithlesh sharma is a developer, writer and speaker. He is a digital nomad and travels around the world while working remotely.",
+    "Learn about Mithlesh Sharma — full-stack product engineer at Atobic Technologies. 1.5+ years building React, React Native, and Node.js apps for 10,000+ users. AWS Certified Developer.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

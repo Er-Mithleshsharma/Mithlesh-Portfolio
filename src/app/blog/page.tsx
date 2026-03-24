@@ -8,9 +8,10 @@ import { Blogs } from "@/components/Blogs";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blogs | Mithlesh sharma",
+  title: "Blog",
   description:
-    "Mithlesh sharma is a developer, writer and speaker. He is a digital nomad and travels around the world while working remotely.",
+    "Technical articles by Mithlesh Sharma on React, Next.js, Redux, Tailwind CSS, Git, and modern web development. Tips, tutorials, and deep dives.",
+  alternates: { canonical: "/blog" },
 };
 
 export default async function Blog() {

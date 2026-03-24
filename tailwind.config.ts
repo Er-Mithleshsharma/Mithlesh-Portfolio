@@ -17,6 +17,20 @@ const config: Config = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      animation: {
+        "sidebar-pulse": "sidebar-pulse 2s ease-in-out infinite",
+        "sidebar-ping": "sidebar-ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite",
+      },
+      keyframes: {
+        "sidebar-pulse": {
+          "0%, 100%": { transform: "scale(1)", opacity: "0.8" },
+          "50%": { transform: "scale(1.1)", opacity: "1" },
+        },
+        "sidebar-ping": {
+          "0%": { transform: "scale(1)", opacity: "0.6" },
+          "75%, 100%": { transform: "scale(2)", opacity: "0" },
+        },
+      },
       colors: {
         primary: "var(--neutral-700)",
         secondary: "var(--neutral-500)",
